@@ -1,0 +1,20 @@
+name: ble_receiver_sdk
+description: Connectionless BLE broadcast receiver SDK for Flutter using flutter_blue_plus.
+version: 1.0.0
+publish_to: https://onepub.dev/api/ulyuvuhnof
+
+environment:
+  sdk: ^3.13.5
+  flutter: ">=3.22.0"
+
+dependencies:
+  device_info_plus: ^13.3.0
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: ^2.3.16
+  permission_handler: ^13.1.1
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
